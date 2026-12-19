@@ -1,0 +1,7 @@
+That's normal, nothing is broken! 🙂 yt-dlp is a command-line tool, so it doesn't open by double-clicking. You run it by typing in cmd, just like ffmpeg. The message is just telling you that.
+
+Now, the same steps as FFmpeg:
+
+Close that window. Move yt-dlp.exe from Downloads (that's on C) to a new folder, D:\Tools\yt-dlp.
+Add D:\Tools\yt-dlp to Path: Path, then Edit, then New, then OK three times.
+Open a new cmd window and type yt-dlp --version.
