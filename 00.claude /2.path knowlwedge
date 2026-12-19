@@ -7,3 +7,10 @@ Then Akash adds one new line to the list: D:\Tools\ffmpeg\bin.
 Next time he types ffmpeg, Windows checks the list again. It finds the new line, looks in D:\Tools\ffmpeg\bin, finds ffmpeg.exe, and runs it. ✅
 
 The Python and Android lines are still on the list, untouched, and nothing moved from D. The list just got one line longer.
+
+
+Sorry! Let me try it in Hinglish, in 3 lines:
+
+• Path = ek list hai folders ki. Windows usme dhoondhta hai jab tum cmd mein kuch type karte ho.
+• Edit = us list ko kholna. Andar wala New = list mein ek nayi line jodna. ✅
+• Bahar wala New = ek alag nayi list banana, jo Windows dekhta hi nahi. ❌
