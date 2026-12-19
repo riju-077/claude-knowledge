@@ -1,0 +1,10 @@
+Ravi: tools installed on his laptop 💻
+Ravi installs FFmpeg, Whisper, yt-dlp and HyperFrames with cmd, plus the Claude desktop app (paid). He tells Claude "edit my video." Claude runs FFmpeg on his laptop to cut silences, Whisper to make captions and yt-dlp to grab a YouTube clip. His 2 GB file never leaves his laptop, and the final MP4 is saved in his folder.
+
+Priya: tools on Claude's cloud server ☁️
+Priya installs nothing and uses free Claude. She uploads her video, and Claude runs the same FFmpeg and Whisper on its cloud server, then sends back the MP4. It's easy, but the 2 GB upload was slow and yt-dlp got blocked by YouTube on the server.
+
+Akash: adds a plugin (Bang motion) 📖
+Akash also installs nothing. He adds the Bang motion plugin to his Claude account. The plugin installs no software. It gives Claude instruction files on how to write better animations. Claude then uses HyperFrames on its cloud server with those instructions, and the graphics come out better, like the Mistake 4 sample.
+
+Result: Ravi has local tools, Priya has cloud tools, and Akash has cloud tools plus better instructions.
