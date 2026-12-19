@@ -1,0 +1,9 @@
+Here's a short story.
+
+Akash opens cmd and types ffmpeg. Windows says: "Okay, let me find ffmpeg.exe." It takes out its Path list and checks each folder on it one by one: the Python folder, the Android folder, and so on. ffmpeg isn't in any of them, so Windows says "'ffmpeg' is not recognized." ❌
+
+Then Akash adds one new line to the list: D:\Tools\ffmpeg\bin.
+
+Next time he types ffmpeg, Windows checks the list again. It finds the new line, looks in D:\Tools\ffmpeg\bin, finds ffmpeg.exe, and runs it. ✅
+
+The Python and Android lines are still on the list, untouched, and nothing moved from D. The list just got one line longer.
