@@ -1,0 +1,11 @@
+The current avatar (05_avatar\avatar_photo.mp4) was made with Ditto, a free, open-source talking-head model from Ant Group (Apache-2.0 licence).
+
+You can see this in 05_avatar\photo_avatar.ipynb, the Kaggle notebook. It loads Ditto's v0.4_hubert_cfg_pytorch checkpoint and makes the video like this:
+- It starts from one still photo of Vineet.
+- It uses the voice audio to drive the mouth and head, so the lips follow the words.
+
+The voice comes from Chatterbox, also free (MIT licence), cloned from Vineet's voice sample. That's why the voice in the avatar matches 04_audio\voice.wav.
+
+Two other models appear in the project but did not make the current avatar:
+- LatentSync 1.5 is the old plan in CLAUDE.md (the 13-second clip with lip-sync). That file is out of date on this point.
+- EchoMimicV3-Flash is in 05_avatar\body_avatar.ipynb, a separate notebook for an avatar with body movement.
