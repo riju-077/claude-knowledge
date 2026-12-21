@@ -9,3 +9,20 @@ The voice comes from Chatterbox, also free (MIT licence), cloned from Vineet's v
 Two other models appear in the project but did not make the current avatar:
 - LatentSync 1.5 is the old plan in CLAUDE.md (the 13-second clip with lip-sync). That file is out of date on this point.
 - EchoMimicV3-Flash is in 05_avatar\body_avatar.ipynb, a separate notebook for an avatar with body movement.
+
+
+
+Yes, it's exactly the same thing.
+
+Your way:
+1. Make a new environment.
+2. Activate it.
+3. pip install -r requirements.txt
+
+What I did:
+1. Made a new environment: py -3.11 -m venv .venv
+2. Installed from the skill's own requirements file: .venv\Scripts\python.exe -m pip install -r requirements.txt
+
+The only difference is that I skipped "activate". Calling the venv's own python.exe directly does the same job. It's just easier for me than activating, because each command I run starts in a fresh shell.
+
+So it's your normal practice, just done for the effects skill. The 410 MB is only big because mediapipe and opencv are heavy libraries.
